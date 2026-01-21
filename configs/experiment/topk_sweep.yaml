@@ -1,0 +1,18 @@
+# @package _global_
+# Sweep configuration for ignore-top-k experiments
+# Run with: python src/run_experiment.py --multirun experiment=topk_sweep
+
+defaults:
+  - override /hydra/sweeper: basic
+
+# Override sweep directory
+hydra:
+  mode: MULTIRUN
+  sweeper:
+    params:
+      # Sweep over k values from Sun et al. (2025)
+      k_percent: 0,4,8,12,16
+      # Multiple seeds for statistical significance
+      seed: 1,2,3
+
+# This creates 5 x 3 = 15 runs total

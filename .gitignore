@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and outputs
+*.log
+slurm_logs/
+outputs/
+wandb/
+
+# Cache
+.cache/
+*.cache
+
+# Environment files
+.env
+
+# Model weights and large files
+*.bin
+*.pt
+*.pth
+*.safetensors
+pruned_model/
+
+# Data files (encrypted datasets)
+*.enc
+*.enc.extracted/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Hydra outputs
+multirun/
+model-organisms-for-EM/
